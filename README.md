@@ -16,7 +16,7 @@
 Requires macOS 13+ and Xcode Command Line Tools (`swiftc`).
 
 ```bash
-git clone https://github.com/<your-username>/Mac-Volume-Scroll.git
+git clone https://github.com/NickLeDonne/Mac-Volume-Scroll.git
 cd Mac-Volume-Scroll
 ./build.sh --install
 open "/Applications/Volume Scroll.app"
