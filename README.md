@@ -11,7 +11,17 @@
 - **Smooth Trackpad & Mouse Wheel Support** — Handles both discrete scroll wheel notches and continuous trackpad gestures (with momentum filtering so flicks don't overshoot) plus customizable sensitivity and scroll direction inversion.
 - **Zero Dependencies** — Pure Swift (`Cocoa`, `CoreAudio`, `AudioToolbox`, `ApplicationServices`, `ServiceManagement`).
 
-## Build & Install
+## Download & Install (Releases)
+
+1. Download the latest `Volume-Scroll-<version>.dmg` from the [Releases](https://github.com/NickLeDonne/Mac-Volume-Scroll/releases) page (Universal binary — works on both Apple Silicon and Intel Macs, macOS 13+).
+2. Open the `.dmg` and drag **Volume Scroll** into your **Applications** folder.
+3. Launch **Volume Scroll** from Applications.
+   - *Note:* Because the app is ad-hoc signed (not notarized with an Apple Developer ID), macOS may warn that it's from an unidentified developer on first launch. Either **Right-click → Open** in Applications, or run:
+     ```bash
+     xattr -cr "/Applications/Volume Scroll.app"
+     ```
+
+## Build from Source
 
 Requires macOS 13+ and Xcode Command Line Tools (`swiftc`).
 
@@ -28,6 +38,14 @@ To build without installing into `/Applications`:
 ./build.sh
 open "build/Volume Scroll.app"
 ```
+
+To package a Universal `.dmg` for GitHub Releases:
+
+```bash
+./package-dmg.sh
+```
+
+The resulting `.dmg` will be created in `dist/Volume-Scroll-<version>.dmg`.
 
 ## Permissions
 
