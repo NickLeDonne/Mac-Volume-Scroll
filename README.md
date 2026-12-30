@@ -2,6 +2,10 @@
 
 **Volume Scroll** is a lightweight, native macOS menu bar utility that lets you adjust system volume by scrolling anywhere along your **Dock** or **Menu Bar**.
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="Volume Scroll menu bar dropdown" width="500" />
+</p>
+
 ## Features
 
 - **Scroll on the Dock** — Works with bottom, left, or right Dock placement, auto-hide, resizing, and multiple displays. Choose between **Dock Bar Only** or **Full Dock Edge**.
